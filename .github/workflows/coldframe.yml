@@ -11,8 +11,8 @@ on:
         description: Composition id
         required: true
       chunks:
-        description: Parallel machines (1-20)
-        default: "8"
+        description: Parallel machines (1-20; default 20 on this public repo)
+        default: "20"
       props:
         description: Input props (JSON)
         default: "{}"
