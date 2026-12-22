@@ -1,0 +1,33 @@
+{
+  "name": "coldframe-threejs-test",
+  "version": "1.0.0",
+  "description": "A 1080p30 Three.js test animation rendered in the cloud with Coldframe",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render ThreeJsTest out/ThreeJsTest.mp4",
+    "still": "remotion still ThreeJsTest",
+    "typecheck": "tsc --noEmit",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.551",
+    "@remotion/three": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.188.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
