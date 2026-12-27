@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><title>Film preview</title>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<canvas id=stage width=1920 height=1080 style="width:100%"></canvas><input id=seek type=range min=0 step=.04 style="width:100%">
+<script type=module>import {createFilm,DURATION} from './src/film/film.js';window.ready=createFilm(stage,'public/film/font.woff2').then(f=>{window.film=f;seek.max=DURATION;seek.oninput=()=>f.draw(+seek.value);f.draw(0)})</script>
