@@ -64,7 +64,7 @@ const shaft=new T.Group();S3.add(shaft);for(const y of [5,10,15])for(let q=0;q<4
 return {s:S3,lob,shaft}}
 function kitchen(){const S4=stage('#f7dfb4',{env:.42,key:'#ffe2a8',keyI:2.5,from:[-6,8,6],rim:'#fff1cf',rimI:1.4});mesh(rbox(24,.4,16,.05),new T.MeshStandardMaterial({map:checker('#f6e6c8','#e8b98a',7),roughness:.6}),[0,-.2,0],[1,1,1],[0,0,0],S4);mesh(rbox(24,12,.4,.05),mat('#f4d49c',.95),[0,5.8,-5],[1,1,1],[0,0,0],S4);
 {const teal=mat('#2b9389',.6),top=mat('#fbf1dc',.4);mesh(rbox(12,1.7,1.6,.08),teal,[-1,.85,-4],[1,1,1],[0,0,0],S4);mesh(rbox(12.2,.18,1.8,.06),top,[-1,1.78,-3.95],[1,1,1],[0,0,0],S4);for(let i=0;i<6;i++){mesh(rbox(1.8,1.3,.08,.05),mat('#37a79c',.6),[-6+i*2,.85,-3.17],[1,1,1],[0,0,0],S4);mesh(SPH,brass,[-5.3+i*2,1.2,-3.1],[.07,.07,.07],[0,0,0],S4)}
-  const f=fridge();f.scale.setScalar(1.5);f.position.set(6.6,0,-3.9);S4.add(f);
+  const f=fridge();f.scale.setScalar(1.5);f.position.set(6.6,0,-3.9);S4.add(f);S4.fridge=f;
   const sky=new T.MeshBasicMaterial({color:'#aee6f5'});const w=new T.Mesh(new T.PlaneGeometry(4.2,3),sky);w.position.set(-2.4,4.3,-4.78);S4.add(w);mesh(SPH,new T.MeshBasicMaterial({color:'#fff6c9'}),[-3.4,5,-4.77],[.5,.5,.01],[0,0,0],S4);for(const [x,r] of [[-1.9,.5],[-1.4,.36],[-2.4,.34]])mesh(SPH,new T.MeshBasicMaterial({color:'#fff'}),[x,4.1,-4.76],[r,r*.6,.01],[0,0,0],S4);
   const fr=mat('#fffaf0',.5);for(const [x,y,a,b] of [[-2.4,5.85,4.6,.2],[-2.4,2.75,4.8,.26],[-4.55,4.3,.2,3.2],[-.25,4.3,.2,3.2],[-2.4,4.3,.12,3],[-2.4,4.3,4.2,.12]])mesh(rbox(a,b,.26,.05),fr,[x,y,-4.7],[1,1,1],[0,0,0],S4);
   for(const s of [-1,1]){const c=mat('#e2553f',.9);for(let i=0;i<4;i++)mesh(new T.CapsuleGeometry(.17,3,8,16),c,[-2.4+s*(1.75+i*.25),4.35,-4.45+.06*(i%2)],[1,1,1],[0,0,s*.04],S4)}
@@ -83,4 +83,4 @@ for(let i=-9;i<22;i++){mesh(rbox(rn+.03,5,4.2,.05),stp,[i*rn,i*rise-2.5,-.3],[1,
 [[-1.6,1],[1.9,2],[5.3,3],[7.3,4]].forEach(([x,n])=>{const y=x*rise+5.0,tx=tex(256,256,c=>{c.fillStyle='#fff6df';c.beginPath();c.arc(128,128,124,0,7);c.fill();c.fillStyle='#0d7f78';c.beginPath();c.arc(128,128,106,0,7);c.fill();c.fillStyle='#fff6df';c.font='800 160px Ink';c.textAlign='center';c.textBaseline='middle';c.fillText(n,128,138)});const p=new T.Mesh(new T.CircleGeometry(.78,48),new T.MeshStandardMaterial({map:tx,roughness:.7}));p.position.set(x-1.6,y+.9,-2.36);S6.add(p)});
 
 return {s:S6,rise,rn}}
-return {...G,T,R,cam,look,mix,lerp3,stage,tex,checker,KID,DAD,BRU,numbers,safe,car,jar,sofa,fridge,stick,stone,carpet,brass,wood,local,walk,hotelStairs,lobby,kitchen,street,aptStairs}}
+return {...G,canvas,T,R,cam,look,mix,lerp3,stage,tex,checker,KID,DAD,BRU,numbers,safe,car,jar,sofa,fridge,stick,stone,carpet,brass,wood,local,walk,hotelStairs,lobby,kitchen,street,aptStairs}}
